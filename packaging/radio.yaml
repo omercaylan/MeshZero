@@ -19,6 +19,7 @@ Lora:
 GPS:
   # ATGM336H GNSS receiver on the cap, 115200 baud.
   SerialPath: /dev/ttyS0
+  PreferATGM336H: true
 
 I2C:
   # Bus behind the cap's Grove port; lets the daemon find I2C sensors.
